@@ -1,0 +1,37 @@
+{
+  "title": "Synthetic Datasets as an Ethical Laboratory",
+  "tagline": "Injecting controlled bias into synthetic data to see how it affects a model's fairness, explainability and robustness.",
+  "year": 2025,
+  "context": "University course (FEUP/FCUP – Artificial Intelligence and Society)",
+  "team": [{ "name": "Alexandre Costa", "role": "Sole author" }],
+  "myRole": "Designed the experiments, built the generation and evaluation pipeline, and wrote the paper.",
+  "tags": ["machine-learning", "ai-ethics", "fairness", "explainability", "robustness", "python", "university"],
+  "tech": ["Python", "scikit-learn", "SHAP", "biasondemand", "pandas", "NumPy", "Matplotlib", "Seaborn", "Jupyter"],
+  "highlights": [
+    "108 synthetic datasets across 10 bias suites, each varying one bias parameter in steps of 0.1",
+    "Three composite scores covering fairness, SHAP-based explainability and robustness",
+    "Representation bias was the worst case for fairness (unfairness score 0.507) while robustness stayed at 0.986",
+    "Interaction proxy bias degraded all three pillars, lowering robustness to 0.865"
+  ],
+  "media": {
+    "hero": "media/hero.gif",
+    "thumbnail": "media/thumbnail.png",
+    "screenshots": [
+      "media/screenshots/01-fairness-comparison.png",
+      "media/screenshots/02-explainability-comparison.png",
+      "media/screenshots/03-robustness-comparison.png",
+      "media/screenshots/04-fairness-representation-bias.png",
+      "media/screenshots/05-robustness-interaction-proxy.png",
+      "media/screenshots/06-explainability-measurement-bias-r.png",
+      "media/diagrams/causal-model.png",
+      "media/diagrams/pipeline.png"
+    ],
+    "clips": []
+  },
+  "links": {
+    "repo": "https://github.com/alexandre2004costa/Synthetic_Datasets_as_an_Ethical_Laboratory",
+    "video": "",
+    "demo": "",
+    "report": "https://github.com/alexandre2004costa/Synthetic_Datasets_as_an_Ethical_Laboratory/blob/master/Paper.pdf"
+  }
+}
